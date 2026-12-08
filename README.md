@@ -54,28 +54,28 @@
 ### 🎨 1. 2D 設計與插畫作品 (2D Design)
 | 作品 1 | 作品 2 | 作品 3 |
 | :---: | :---: | :---: |
-| <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/2D(1).jpg" width="220"> | <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/2D(2).jpg" width="220"> | <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/2D(3).PNG" width="220"> |
+| <img src="./2D(1).jpg" width="220"> | <img src="./2D(2).jpg" width="220"> | <img src="./2D(3).PNG" width="220"> |
 
 ### 🧊 2. 3D 建模與視覺作品 (3D Modeling)
 | 作品 1 | 作品 2 | 作品 3 |
 | :---: | :---: | :---: |
-| <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/3D(1).png" width="220"> | <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/3D(2).PNG" width="220"> | <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/3D(3).PNG" width="220"> |
+| <img src="./3D(1).png" width="220"> | <img src="./3D(2).PNG" width="220"> | <img src="./3D(3).PNG" width="220"> |
 
 ### 🖌️ 3. 電腦繪圖與色彩學 (Computer Graphics & Color Theory)
 | 電腦繪圖 1 | 電腦繪圖 2 | 色彩學構成 |
 | :---: | :---: | :---: |
-| <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/電腦繪圖1.PNG" width="220"> | <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/電腦繪圖2.jpg" width="220"> | <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/色彩學.PNG" width="220"> |
+| <img src="./電腦繪圖1.PNG" width="220"> | <img src="./電腦繪圖2.jpg" width="220"> | <img src="./色彩學.PNG" width="220"> |
 
 ### ✍️ 4. 表達性藝術創作 (Expressive Arts)
 > 以蠟筆手繪搭配新詩與關鍵字聯想，紀錄生活感悟與自我對話。
 
 | 作品 1 | 作品 2 | 作品 3 |
 | :---: | :---: | :---: |
-| <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/表達性藝術創作1.PNG" width="220"> | <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/表達性藝術創作2.HEIC" width="220"> | <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/表達性藝術創作3.HEIC" width="220"> |
+| <img src="./表達性藝術創作1.PNG" width="220"> | <img src="./iloveimg-converted/表達性藝術創作2.jpg" width="220"> | <img src="./iloveimg-converted/表達性藝術創作3.jpg" width="220"> |
 | **作品 4** | **作品 5** | **作品 6** |
-| <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/表達性藝術創作4.HEIC" width="220"> | <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/表達性藝術創作5.HEIC" width="220"> | <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/表達性藝術創作6.HEIC" width="220"> |
+| <img src="./iloveimg-converted/表達性藝術創作4.jpg" width="220"> | <img src="./iloveimg-converted/表達性藝術創作5.jpg" width="220"> | <img src="./iloveimg-converted/表達性藝術創作6.jpg" width="220"> |
 | **作品 7** | **作品 8** | **作品 9** |
-| <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/表達性藝術創作7.HEIC" width="220"> | <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/表達性藝術創作8.HEIC" width="220"> | <img src="./數位履歷-20261208T085141Z-1-001/數位履歷/表達性藝術創作9.HEIC" width="220"> |
+| <img src="./iloveimg-converted/表達性藝術創作7.jpg" width="220"> | <img src="./iloveimg-converted/表達性藝術創作8.jpg" width="220"> | <img src="./iloveimg-converted/表達性藝術創作9.jpg" width="220"> |
 
 ---
 
